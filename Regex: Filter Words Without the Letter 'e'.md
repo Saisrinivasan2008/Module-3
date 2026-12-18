@@ -25,3 +25,4 @@ To write a Python program that filters out and returns all elements from a list 
 
 
 ## Result
+Thus the code was runned sucessfully.
